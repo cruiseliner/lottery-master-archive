@@ -2,27 +2,27 @@
   "games": {
     "megamillions": {
       "current_era": "mm-2025",
-      "draws_csv_sha256": "3b0a8009eccce05b551ab949905aa935a10e6352e1ef554c67b57ae3b199b716",
+      "draws_csv_sha256": "557f3abab123a470dea149b208c9d8c0641b4fe388e17a7864d619de5085009f",
       "first_draw": "2002-05-17",
-      "last_draw": "2026-11-27",
-      "missing_csv_sha256": "f69da6f8e8b4a6747ad1f88096f65b5d687c480544fe15bbae59018be4d77785",
+      "last_draw": "2026-12-01",
+      "missing_csv_sha256": "c5dd1407487aa221730f6aec75b79fe19fb59c0bfb125699bb1c2b5bffce152a",
       "ny_dataset": "5xaw-6ayf",
       "ny_dataset_url": "https://data.ny.gov/resource/5xaw-6ayf.json",
-      "rows": 2561
+      "rows": 2562
     },
     "powerball": {
       "current_era": "pb-2015",
-      "draws_csv_sha256": "aeeeb69e5f6814871850b0a45f642f2a8d5c6722696eba06f5f55fd12287db84",
+      "draws_csv_sha256": "0685ecb264cf7a22c929077bce073159f3babf21e591be2dcd96f38dccb4d9bb",
       "first_draw": "2010-02-03",
-      "last_draw": "2026-11-28",
+      "last_draw": "2026-11-30",
       "missing_csv_sha256": "b5073dc116062aa617436568e41d722d88a1cd6ebb2b5cb7ffe17d9f8a118dae",
       "ny_dataset": "d6yy-54nr",
       "ny_dataset_url": "https://data.ny.gov/resource/d6yy-54nr.json",
-      "rows": 2031
+      "rows": 2032
     }
   },
-  "ingest_log_csv_sha256": "67165eb00c003e2a35ae9023501fb64f69dc933c61e8af014ac696ad747fdf94",
+  "ingest_log_csv_sha256": "e466120970b25b8f50a6640fe9b0b76bb72e9a63503a9e763c2d34c26ae26ab0",
   "schema_version": 2,
   "tool_version": "0.1.0",
-  "updated_at": "2026-11-29T19:13:45Z"
+  "updated_at": "2026-12-02T08:58:33Z"
 }

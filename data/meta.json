@@ -12,17 +12,17 @@
     },
     "powerball": {
       "current_era": "pb-2015",
-      "draws_csv_sha256": "297d12534b742660855a3b3eece5212318f22c6ae4503c0b8a8dbeb9eecb48a9",
+      "draws_csv_sha256": "5dc9e5dc416878377e189f94395e736e53fbfaa2f0fff7f8815e92ab03914712",
       "first_draw": "2010-02-03",
-      "last_draw": "2026-12-28",
+      "last_draw": "2026-12-30",
       "missing_csv_sha256": "b5073dc116062aa617436568e41d722d88a1cd6ebb2b5cb7ffe17d9f8a118dae",
       "ny_dataset": "d6yy-54nr",
       "ny_dataset_url": "https://data.ny.gov/resource/d6yy-54nr.json",
-      "rows": 2044
+      "rows": 2045
     }
   },
-  "ingest_log_csv_sha256": "6a9decfc6245834d818e09e0fc8ea4a0ab16a984099ec05a937e6fc42e85ea92",
+  "ingest_log_csv_sha256": "3b94a5fe445316965f27cceaab1eef1cf6c2d6326c6199f6f6ead07b8f9d31bd",
   "schema_version": 2,
   "tool_version": "0.1.0",
-  "updated_at": "2026-12-30T23:23:10Z"
+  "updated_at": "2026-12-31T18:42:33Z"
 }
